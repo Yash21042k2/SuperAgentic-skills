@@ -1,0 +1,8 @@
+{
+  "name": "@superagentic/skills",
+  "version": "1.0.0",
+  "description": "Curated skill library for AI coding assistants",
+  "bin": { "superagentic-skills": "bin/install.js" },
+  "files": ["skills", "bin"],
+  "license": "MIT"
+}
